@@ -1,7 +1,7 @@
 title: "NVIDIA — The Complete Guide"
 description: "From Silicon to Supercomputers: Understanding NVIDIA GPUs, CUDA, Data Centers, and the Accelerated Computing Ecosystem. A comprehensive learning path for engineers and researchers."
 baseurl: "/nvidia"
-url: "https://karam-nus.github.io"
+url: "https://divine-benevolence.github.io"
 
 markdown: kramdown
 highlighter: rouge
