@@ -1,5 +1,6 @@
 ---
 title: "Home"
+permalink: /
 ---
 
 # 🟢 NVIDIA — The Complete Guide

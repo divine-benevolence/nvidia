@@ -18,6 +18,7 @@ kramdown:
       line_numbers: true
 
 plugins:
+  - jekyll-sitemap
   - jekyll-relative-links
 
 relative_links:
