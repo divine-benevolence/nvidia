@@ -1,0 +1,92 @@
+nv-vr: { title: "NVIDIA Vera Rubin NVL72", url: "https://www.nvidia.com/en-us/data-center/vera-rubin-nvl72", by: "NVIDIA", year: 2026, kind: "Chips and systems" }
+rubin-blog: { title: "Inside the NVIDIA Rubin platform: six new chips, one AI supercomputer", url: "https://developer.nvidia.com/blog/inside-the-nvidia-rubin-platform-six-new-chips-one-ai-supercomputer/", by: "NVIDIA", year: 2026, kind: "Chips and systems" }
+rubin-sth: { title: "NVIDIA launches next-generation Rubin AI compute platform at CES 2026", url: "https://www.servethehome.com/nvidia-launches-next-generation-rubin-ai-compute-platform-at-ces-2026/", by: "ServeTheHome", year: 2026, kind: "Chips and systems" }
+rubin-tt: { title: "NVIDIA officially unveils Rubin", url: "https://www.tweaktown.com/news/109558/nvidia-officially-unveils-rubin-its-next-gen-ai-platform-with-huge-upgrades-next-gen-hbm4/index.html", by: "TweakTown", year: 2026, kind: "Chips and systems", note: "Transistor counts of Rubin and Vera." }
+rubin-cut: { title: "Nvidia quietly lowers Vera Rubin HBM4 bandwidth by up to 26%", url: "https://wccftech.com/nvidia-quietly-lowers-vera-rubin-hbm4-bandwidth-by-up-to-26-nvlink-speeds-also-reduced/", by: "Wccftech", year: 2026, kind: "Chips and systems" }
+rubin-stmt: { title: "NVIDIA official statement on the Vera Rubin specification change", url: "https://wccftech.com/nvidia-official-statement-on-vera-rubin-spec-change/", by: "Wccftech", year: 2026, kind: "Chips and systems" }
+pod: { title: "Examining Nvidia’s 60 exaflop Vera Rubin POD", url: "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-seven-chip-vera-rubin-platforms-turns-the-data-center-into-an-ai-factory", by: "Tom’s Hardware", year: 2026, kind: "Chips and systems" }
+lenovo-vr: { title: "Vera Rubin NVL72 product guide", url: "https://lenovopress.lenovo.com/lp2527.pdf", by: "Lenovo", year: 2026, kind: "Chips and systems", note: "GPU power, rack heat and cooling." }
+gb200: { title: "GB200 NVL72", url: "https://www.nvidia.com/en-us/data-center/gb200-nvl72/", by: "NVIDIA", year: 2024, kind: "Chips and systems" }
+gb200-doc: { title: "DGX GB200 user guide: hardware", url: "https://docs.nvidia.com/dgx/dgxgb200-user-guide/hardware.html", by: "NVIDIA", year: 2025, kind: "Chips and systems" }
+gb200-reg: { title: "A closer look at Nvidia’s 120 kW DGX GB200 NVL72", url: "https://www.theregister.com/on-prem/2024/03/21/a-closer-look-at-nvidias-120kw-dgx-gb200-nvl72-rack-system/912087", by: "The Register", year: 2024, kind: "Chips and systems" }
+gb200-semi: { title: "GB200 hardware architecture and component supply chain", url: "https://newsletter.semianalysis.com/p/gb200-hardware-architecture-and-component", by: "SemiAnalysis", year: 2024, kind: "Chips and systems" }
+nv-blackwell: { title: "Inside NVIDIA Blackwell Ultra", url: "https://developer.nvidia.com/blog/inside-nvidia-blackwell-ultra-the-chip-powering-the-ai-factory-era/", by: "NVIDIA", year: 2025, kind: "Chips and systems" }
+blackwell-at: { title: "NVIDIA Blackwell architecture and B200/B100 accelerators announced", url: "https://www.anandtech.com/show/21310", by: "AnandTech", year: 2024, kind: "Chips and systems" }
+hopper-wp: { title: "NVIDIA H100 Tensor Core GPU architecture", url: "https://www.ece.lsu.edu/koppel/gp/refs/gtc22-whitepaper-hopper.pdf", by: "NVIDIA", year: 2022, kind: "Chips and systems", note: "Copy kept by Louisiana State University." }
+ampere-wp: { title: "NVIDIA A100 Tensor Core GPU architecture", url: "https://images.nvidia.com/aem-dam/en-zz/Solutions/data-center/nvidia-ampere-architecture-whitepaper.pdf", by: "NVIDIA", year: 2020, kind: "Chips and systems" }
+volta-wp: { title: "NVIDIA Tesla V100 GPU architecture", url: "https://images.nvidia.com/content/volta-architecture/pdf/volta-architecture-whitepaper.pdf", by: "NVIDIA", year: 2017, kind: "Chips and systems" }
+pascal-wp: { title: "NVIDIA Tesla P100", url: "https://images.nvidia.com/content/pdf/tesla/whitepaper/pascal-architecture-whitepaper.pdf", by: "NVIDIA", year: 2016, kind: "Chips and systems" }
+ga100-wccf: { title: "NVIDIA Ampere GA100 GPU: architecture and comparison table", url: "https://wccftech.com/nvidia-ampere-ga100-gpu-7nm-architecture-specifications-performance-deep-dive/", by: "Wccftech", year: 2020, kind: "Chips and systems", note: "Die sizes and transistor counts from Kepler to Ampere." }
+gt200: { title: "NVIDIA GT200", url: "https://www.techpowerup.com/gpu-specs/nvidia-gt200.g61", by: "TechPowerUp", year: 2008, kind: "Chips and systems" }
+gb202-die: { title: "GB202 die shot beautifully showcases Blackwell", url: "https://www.tomshardware.com/pc-components/gpus/gb202-die-shot-beautifully-showcases-blackwell-in-all-its-glory-gb202-is-24-percent-larger-than-ad102", by: "Tom’s Hardware", year: 2025, kind: "Chips and systems" }
+gpu-specs: { title: "NVIDIA data center GPU specs: a comparison", url: "https://intuitionlabs.ai/articles/nvidia-data-center-gpu-specs", by: "IntuitionLabs", year: 2026, kind: "Chips and systems" }
+vera-doc: { title: "The NVIDIA Vera CPU and Vera Rubin superchip", url: "https://docs.nvidia.com/dccpu/vera-perf-tuning-guide/vera-cpu-and-superchip.html", by: "NVIDIA", year: 2026, kind: "Chips and systems" }
+vera-sth: { title: "NVIDIA’s Vera CPU in detail", url: "https://www.servethehome.com/nvidias-vera-cpu-in-detail-high-perf-chip-takes-aim-at-broader-ai-server-market/", by: "ServeTheHome", year: 2026, kind: "Chips and systems" }
+vera-hc: { title: "Hot Chips 2026: NVIDIA breaks down the 88-core Vera CPU", url: "https://www.tomshardware.com/pc-components/cpus/hot-chips-2026-nvidia-breaks-down-88-core-vera-cpu-spatial-multithreading-benchmarked-1-2-tb-s-socamm2-memory-agentic-workloads-detailed-and-more", by: "Tom’s Hardware", year: 2026, kind: "Chips and systems" }
+vera-sr: { title: "NVIDIA Vera CPU review", url: "https://www.storagereview.com/review/nvidia-vera-cpu-review", by: "StorageReview", year: 2026, kind: "Chips and systems", note: "Independent measurements." }
+vera-rack: { title: "Nvidia powers further into the CPU market with racks of 256 Vera processors", url: "https://www.theregister.com/2026/03/16/nvidia_vera_cpu_rack/", by: "The Register", year: 2026, kind: "Chips and systems" }
+nvlink: { title: "NVLink and NVLink Switch", url: "https://www.nvidia.com/en-us/data-center/nvlink/", by: "NVIDIA", year: 2026, kind: "Networks" }
+nvlink-fusion: { title: "Scaling AI inference performance with NVLink and NVLink Fusion", url: "https://developer.nvidia.com/blog/scaling-ai-inference-performance-and-flexibility-with-nvidia-nvlink-and-nvlink-fusion/", by: "NVIDIA", year: 2025, kind: "Networks" }
+cpo: { title: "Scaling AI factories with co-packaged optics", url: "https://developer.nvidia.com/blog/scaling-ai-factories-with-co-packaged-optics-for-better-power-efficiency", by: "NVIDIA", year: 2025, kind: "Networks" }
+nccl: { title: "NCCL", url: "https://github.com/NVIDIA/nccl", by: "NVIDIA", year: 2026, kind: "Networks" }
+ring: { title: "Horovod: fast and easy distributed deep learning in TensorFlow", url: "https://arxiv.org/abs/1802.05799", by: "Sergeev, Del Balso", year: 2018, kind: "Networks", note: "Explains ring all-reduce." }
+cuda-guide: { title: "CUDA programming guide", url: "https://docs.nvidia.com/cuda/cuda-programming-guide/", by: "NVIDIA", year: 2026, kind: "CUDA and libraries" }
+cuda-133: { title: "CUDA 13.3: tile programming in C++, compiler autotuning and Python updates", url: "https://developer.nvidia.com/blog/nvidia-cuda-13-3-enhances-gpu-development-with-tile-programming-in-c-compiler-autotuning-and-python-updates/", by: "NVIDIA", year: 2026, kind: "CUDA and libraries" }
+cuda-samples: { title: "CUDA samples and changelog", url: "https://github.com/NVIDIA/cuda-samples", by: "NVIDIA", year: 2026, kind: "CUDA and libraries" }
+cuda-python: { title: "CUDA Python", url: "https://github.com/NVIDIA/cuda-python", by: "NVIDIA", year: 2026, kind: "CUDA and libraries" }
+cutile: { title: "cuTile Python", url: "https://github.com/NVIDIA/cutile-python", by: "NVIDIA", year: 2026, kind: "CUDA and libraries" }
+cutlass: { title: "CUTLASS", url: "https://github.com/NVIDIA/cutlass", by: "NVIDIA", year: 2026, kind: "CUDA and libraries" }
+cccl: { title: "CUDA Core Compute Libraries: Thrust, CUB, libcu++", url: "https://github.com/NVIDIA/cccl", by: "NVIDIA", year: 2026, kind: "CUDA and libraries" }
+warp: { title: "NVIDIA Warp", url: "https://github.com/NVIDIA/warp", by: "NVIDIA", year: 2026, kind: "CUDA and libraries" }
+triton: { title: "Triton: a language and compiler for tiled neural network computations", url: "https://github.com/triton-lang/triton", by: "Philippe Tillet and contributors", year: 2019, kind: "CUDA and libraries" }
+nvcc-pypi: { title: "nvidia-cuda-nvcc on PyPI", url: "https://pypi.org/project/nvidia-cuda-nvcc/", by: "NVIDIA", year: 2026, kind: "CUDA and libraries", note: "The compiler used to check every C++ listing here." }
+pypi: { title: "Python Package Index", url: "https://pypi.org", by: "Python Software Foundation", year: 2026, kind: "CUDA and libraries", note: "Version numbers." }
+cudalib: { title: "CUDA library samples", url: "https://github.com/NVIDIA/CUDALibrarySamples", by: "NVIDIA", year: 2026, kind: "CUDA and libraries" }
+roofline: { title: "Roofline: an insightful visual performance model", url: "https://dl.acm.org/doi/10.1145/1498765.1498785", by: "Williams, Waterman, Patterson", year: 2009, kind: "Papers and books" }
+amdahl: { title: "Validity of the single processor approach to achieving large scale computing capabilities", url: "https://dl.acm.org/doi/10.1145/1465482.1465560", by: "Gene Amdahl", year: 1967, kind: "Papers and books" }
+pmpp: { title: "Programming Massively Parallel Processors, 4th edition", url: "https://shop.elsevier.com/books/programming-massively-parallel-processors/hwu/978-0-323-91231-0", by: "Hwu, Kirk, El Hajj", year: 2022, kind: "Papers and books" }
+alexnet: { title: "ImageNet classification with deep convolutional neural networks", url: "https://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks", by: "Krizhevsky, Sutskever, Hinton", year: 2012, kind: "Papers and books" }
+flashattn: { title: "FlashAttention", url: "https://arxiv.org/abs/2205.14135", by: "Dao, Fu, Ermon, Rudra, Ré", year: 2022, kind: "Papers and books" }
+megatron-paper: { title: "Megatron-LM: training multi-billion parameter language models using model parallelism", url: "https://arxiv.org/abs/1909.08053", by: "Shoeybi and others", year: 2019, kind: "Papers and books" }
+zero: { title: "ZeRO: memory optimizations toward training trillion parameter models", url: "https://arxiv.org/abs/1910.02054", by: "Rajbhandari and others", year: 2019, kind: "Papers and books" }
+gpipe: { title: "GPipe: efficient training of giant neural networks using pipeline parallelism", url: "https://arxiv.org/abs/1811.06965", by: "Huang and others", year: 2018, kind: "Papers and books" }
+ringattn: { title: "Ring attention with blockwise transformers", url: "https://arxiv.org/abs/2310.01889", by: "Liu, Zaharia, Abbeel", year: 2023, kind: "Papers and books" }
+fp8: { title: "FP8 formats for deep learning", url: "https://arxiv.org/abs/2209.05433", by: "Micikevicius and others", year: 2022, kind: "Papers and books" }
+nvfp4: { title: "Pretraining large language models with NVFP4", url: "https://arxiv.org/abs/2509.25149", by: "NVIDIA", year: 2025, kind: "Papers and books" }
+mx: { title: "Microscaling data formats for deep learning", url: "https://arxiv.org/abs/2310.10537", by: "Rouhani and others", year: 2023, kind: "Papers and books" }
+nemotron3: { title: "NVIDIA Nemotron 3: efficient and open intelligence", url: "https://arxiv.org/abs/2512.20856", by: "NVIDIA", year: 2025, kind: "Papers and books" }
+tpu1: { title: "In-datacenter performance analysis of a tensor processing unit", url: "https://arxiv.org/abs/1704.04760", by: "Jouppi and others", year: 2017, kind: "Papers and books" }
+systolic: { title: "Why systolic architectures?", url: "https://ieeexplore.ieee.org/document/1653825", by: "H. T. Kung", year: 1982, kind: "Papers and books" }
+poisson: { title: "Computer Architecture: A Quantitative Approach, on die yield", url: "https://shop.elsevier.com/books/computer-architecture/hennessy/978-0-12-811905-1", by: "Hennessy, Patterson", year: 2017, kind: "Papers and books" }
+modelopt: { title: "NVIDIA Model Optimizer", url: "https://github.com/NVIDIA/Model-Optimizer", by: "NVIDIA", year: 2026, kind: "Model software" }
+trtllm: { title: "TensorRT LLM", url: "https://github.com/NVIDIA/TensorRT-LLM", by: "NVIDIA", year: 2026, kind: "Model software" }
+aitune: { title: "NVIDIA AITune", url: "https://github.com/ai-dynamo/aitune", by: "NVIDIA", year: 2026, kind: "Model software" }
+aitune-doc: { title: "AITune documentation", url: "https://docs.nvidia.com/aitune/latest/learn/overview/", by: "NVIDIA", year: 2026, kind: "Model software" }
+megatron: { title: "Megatron-LM and Megatron Core", url: "https://github.com/NVIDIA/Megatron-LM", by: "NVIDIA", year: 2026, kind: "Model software" }
+nemorl: { title: "NeMo RL", url: "https://github.com/NVIDIA-NeMo/RL", by: "NVIDIA", year: 2026, kind: "Model software" }
+dynamo: { title: "NVIDIA Dynamo", url: "https://github.com/ai-dynamo/dynamo", by: "NVIDIA", year: 2026, kind: "Model software" }
+nemotron-ultra: { title: "Nemotron 3 Ultra", url: "https://research.nvidia.com/labs/nemotron/Nemotron-3-Ultra/", by: "NVIDIA Research", year: 2026, kind: "Model software" }
+groot: { title: "Isaac GR00T", url: "https://github.com/NVIDIA/Isaac-GR00T", by: "NVIDIA", year: 2026, kind: "Model software" }
+alpamayo: { title: "Alpamayo", url: "https://github.com/NVlabs/alpamayo", by: "NVIDIA", year: 2026, kind: "Model software" }
+cosmos: { title: "NVIDIA Cosmos", url: "https://github.com/nvidia-cosmos", by: "NVIDIA", year: 2026, kind: "Model software" }
+q3: { title: "NVIDIA announces financial results for third quarter fiscal 2027", url: "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/", by: "NVIDIA", year: 2026, kind: "Business and history" }
+axios-ceo: { title: "Colette Kress named NVIDIA interim CEO", url: "https://www.axios.com/2026/11/12/colette-kress-nvidia-interim-ceo-jensen-huang", by: "Axios", year: 2026, kind: "Business and history" }
+timeline: { title: "NVIDIA corporate timeline", url: "https://www.nvidia.com/en-us/about-nvidia/corporate-timeline/", by: "NVIDIA", year: 2026, kind: "Business and history" }
+arm-10k: { title: "Form 10-K, fiscal 2022: Arm and Mellanox", url: "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000036/nvda-20220130.htm", by: "NVIDIA", year: 2022, kind: "Business and history" }
+groq-deal: { title: "Nvidia’s $20 billion Groq deal produces its first chip", url: "https://www.tomshardware.com/tech-industry/semiconductors/nvidias-20-billion-groq-deal-produces-its-first-chip", by: "Tom’s Hardware", year: 2026, kind: "Business and history" }
+groq-tc: { title: "Nvidia to license Groq technology and hire its leaders", url: "https://techcrunch.com/2025/12/24/nvidia-acquires-ai-chip-challenger-groq-for-20b-report-says/", by: "TechCrunch", year: 2025, kind: "Business and history" }
+roadmap: { title: "Nvidia updates its data center roadmap", url: "https://www.tomshardware.com/pc-components/gpus/nvidia-updates-data-center-roadmap-with-rosa-cpu-and-stacked-feynman-gpus-optical-nvlink-groq-lpus-with-nvfp4-and-nvlink-also-on-deck", by: "Tom’s Hardware", year: 2026, kind: "Business and history" }
+roadmap-hpc: { title: "Huang shares Nvidia roadmap showing more chips, NVL1152", url: "https://www.hpcwire.com/2026/03/17/huang-shares-nvidia-roadmap-showing-more-chips-nvl1152-scale-up-cpo/", by: "HPCwire", year: 2026, kind: "Business and history" }
+kyber: { title: "Nvidia’s Kyber rack for Rubin Ultra slips to 2028", url: "https://www.tomshardware.com/pc-components/gpus/nvidias-kyber-rack-for-rubin-ultra-slips-to-2028", by: "Tom’s Hardware", year: 2026, kind: "Business and history" }
+kyber-dcd: { title: "Nvidia pushes Kyber release to 2028 following manufacturing concerns: report", url: "https://www.datacenterdynamics.com/en/news/nvidia-pushes-kyber-release-to-2028-following-manufacturing-concerns-report/", by: "Data Center Dynamics", year: 2026, kind: "Business and history" }
+intact: { title: "Huang vows to deliver ‘giant amounts’ of Vera Rubin, says roadmap is intact", url: "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-huang-vows-to-deliver-giant-amounts-of-vera-rubin-company-says-that-our-roadmap-is-intact", by: "Tom’s Hardware", year: 2026, kind: "Business and history" }
+price-aim: { title: "GPU price index", url: "https://aimultiple.com/gpu-index", by: "AIMultiple", year: 2026, kind: "Business and history" }
+price-cfg: { title: "GPU cloud pricing explained: H100, B200", url: "https://computingforgeeks.com/gpu-cloud-pricing-explained-h100-b200/", by: "ComputingForGeeks", year: 2026, kind: "Business and history" }
+price-lambda: { title: "Lambda pricing", url: "https://lambda.ai/pricing", by: "Lambda", year: 2026, kind: "Business and history" }
+asics-toms: { title: "Custom AI ASICs examined, from Broadcom to MTIA", url: "https://www.tomshardware.com/tech-industry/semiconductors/custom-ai-asics-examined-from-broadcom-to-mtia", by: "Tom’s Hardware", year: 2026, kind: "Rivals" }
+omdia: { title: "2028: the year of the custom ASIC transition", url: "https://omdia.tech.informa.com/blogs/2026/aug/2028-the-year-of-the-custom-asic-transition", by: "Omdia", year: 2026, kind: "Rivals" }
+tpu8: { title: "TPU 8t and TPU 8i technical deep dive", url: "https://cloud.google.com/blog/products/compute/tpu-8t-and-tpu-8i-technical-deep-dive", by: "Google Cloud", year: 2026, kind: "Rivals" }
+mi455: { title: "AMD launches MI455X and Helios", url: "https://xenospectrum.com/en/amd-mi455x-helios-launch/", by: "XenoSpectrum", year: 2026, kind: "Rivals" }
+customchips: { title: "Hyperscaler custom AI chips in 2026", url: "https://www.spheron.network/blog/hyperscaler-custom-ai-chips-2026-trainium-tpu-maia-mtia-vs-nvidia-gpu/", by: "Spheron", year: 2026, kind: "Rivals" }
+lpx: { title: "NVIDIA Groq 3 LPX", url: "https://www.nvidia.com/en-us/data-center/lpx/", by: "NVIDIA", year: 2026, kind: "Rivals" }
+horowitz: { title: "Computing’s energy problem (and what we can do about it)", url: "https://ieeexplore.ieee.org/document/6757323", by: "Mark Horowitz", year: 2014, kind: "Papers and books" }

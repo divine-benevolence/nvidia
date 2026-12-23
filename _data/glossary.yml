@@ -1,0 +1,45 @@
+- { t: SM, a: [SMs, streaming multiprocessor], d: "The building block of a GPU: schedulers, registers, 128 lanes, four tensor cores and 256 KB of fast memory on a Hopper chip.", u: /02_gpu_microarchitecture }
+- { t: Warp, a: [warps], d: "32 threads that execute the same instruction together.", u: /02_gpu_microarchitecture }
+- { t: Tensor core, a: [tensor cores], d: "A unit that multiplies small matrices and adds the result to a third. It does nothing else.", u: /02_gpu_microarchitecture#tensor-cores }
+- { t: Occupancy, d: "The share of an SM’s 64 warp slots that are filled.", u: /02_gpu_microarchitecture }
+- { t: Divergence, d: "Threads of one warp taking different branches, so the sides must run one after the other.", u: /02_gpu_microarchitecture }
+- { t: Coalescing, d: "Merging the reads of neighbouring threads into a few large ones.", u: /02_gpu_microarchitecture }
+- { t: Shared memory, d: "Fast memory on the SM that a block of threads controls from code.", u: /02_gpu_microarchitecture }
+- { t: SIMT, d: "Single instruction, multiple threads: you write for one thread and the hardware runs 32 in step.", u: /02_gpu_microarchitecture }
+- { t: HBM, d: "High Bandwidth Memory: memory chips stacked beside the processor, joined by thousands of short wires.", u: /02_gpu_microarchitecture }
+- { t: SRAM, d: "Memory made of ordinary transistors on the die itself. Very fast and very bulky.", u: /13_asics_and_competitors }
+- { t: Die, a: [dies], d: "One rectangular piece of silicon cut from a wafer.", u: /die_wall }
+- { t: Reticle limit, d: "The largest area a lithography machine can expose at once: 26 by 33 mm, or 858 mm².", u: /08_gpu_generations }
+- { t: Interposer, d: "A slab of silicon that carries dense wiring between dies in one package.", u: /08_gpu_generations }
+- { t: Yield, d: "The share of dies on a wafer that work.", u: /08_gpu_generations }
+- { t: Kernel, a: [kernels], d: "A function that runs on the GPU, executed by many threads at once.", u: /03_cuda_programming }
+- { t: CUDA, d: "NVIDIA’s platform for general programming of its GPUs, announced in 2006.", u: /03_cuda_programming }
+- { t: Stream, a: [streams], d: "A queue of GPU work that runs in order. Different streams may overlap.", u: /03_cuda_programming }
+- { t: Pinned memory, d: "CPU memory the operating system may not move, so the GPU can copy it in the background.", u: /03_cuda_programming }
+- { t: cuTile, d: "NVIDIA’s language for writing kernels about tiles of data instead of single threads.", u: /03_cuda_programming }
+- { t: CUTLASS, d: "NVIDIA’s open templates for building matrix kernels.", u: /04_nvidia_libraries }
+- { t: NCCL, d: "The library that moves and combines data between GPUs.", u: /04_nvidia_libraries }
+- { t: Roofline, d: "A chart of reachable speed: a slope set by memory that meets a flat roof set by arithmetic.", u: /01_gpu_fundamentals }
+- { t: Latency, d: "How long one thing takes from start to finish.", u: /01_gpu_fundamentals }
+- { t: Throughput, d: "How many things are finished per second.", u: /01_gpu_fundamentals }
+- { t: AITune, d: "A tool that tries several inference backends on your PyTorch model and keeps the fastest.", u: /05_optimization_stack }
+- { t: TensorRT, d: "NVIDIA’s compiler for fixed inference graphs.", u: /05_optimization_stack }
+- { t: BF16, d: "A 16-bit float with the range of FP32 and less precision.", u: /14_quantization }
+- { t: FP8, d: "An 8-bit float. E4M3 favours precision and E5M2 favours range.", u: /14_quantization }
+- { t: NVFP4, d: "NVIDIA’s 4-bit format: 16 tiny floats share one 8-bit scale.", u: /14_quantization }
+- { t: Mixture of experts, d: "A model made of many small networks, of which each token visits a few.", u: /07_parallelism }
+- { t: All-reduce, d: "Adding up numbers held on many GPUs so that every one ends with the total.", u: /07_parallelism }
+- { t: ZeRO, d: "Sharing out optimiser state, gradients or weights between data-parallel GPUs.", u: /07_parallelism }
+- { t: NVLink, d: "NVIDIA’s private link between GPUs. One GPU can read another’s memory by address.", u: /10_multi_gpu_interconnects }
+- { t: NVSwitch, d: "A chip that lets every GPU in a group reach every other at full NVLink speed.", u: /10_multi_gpu_interconnects }
+- { t: InfiniBand, d: "A network made for supercomputers that does not drop packets.", u: /10_multi_gpu_interconnects }
+- { t: RDMA, d: "Reading or writing another machine’s memory without involving its operating system.", u: /10_multi_gpu_interconnects }
+- { t: Co-packaged optics, d: "Turning electricity into light inside the switch chip’s package instead of in a plug-in module.", u: /10_multi_gpu_interconnects }
+- { t: NVLink-C2C, d: "The coherent link between NVIDIA’s CPU and GPU.", u: /09_nvidia_cpus }
+- { t: Superchip, d: "One board with an NVIDIA CPU and one or two GPUs joined by NVLink-C2C.", u: /09_nvidia_cpus }
+- { t: NVL72, d: "A rack in which 72 GPUs form one NVLink domain.", u: /11_data_center_architectures }
+- { t: PUE, d: "Power at the building’s meter divided by power used by the computers.", u: /11_data_center_architectures }
+- { t: MIG, d: "Cutting one GPU into as many as seven isolated parts.", u: /11_data_center_architectures }
+- { t: Systolic array, d: "A grid of multipliers through which data is passed from neighbour to neighbour.", u: /13_asics_and_competitors }
+- { t: TPU, d: "Google’s own AI chip.", u: /13_asics_and_competitors }
+- { t: Nemotron, d: "NVIDIA’s family of open language models.", u: /06_nvidia_models }

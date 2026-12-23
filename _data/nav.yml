@@ -1,0 +1,43 @@
+- part: Start here
+  line: 0
+  pages:
+    - { title: Home, url: / }
+    - { title: The Big Picture, url: /big_picture }
+    - { title: The Die Wall, url: /die_wall }
+- part: The chip
+  line: 1
+  pages:
+    - { n: 1, title: Why a GPU, url: /01_gpu_fundamentals }
+    - { n: 2, title: Inside one SM, url: /02_gpu_microarchitecture }
+    - { n: 3, title: Ten years of chips, url: /08_gpu_generations }
+- part: The software
+  line: 2
+  pages:
+    - { n: 4, title: Writing CUDA, url: /03_cuda_programming }
+    - { n: 5, title: The library shelf, url: /04_nvidia_libraries }
+    - { n: 6, title: Making a model fast, url: /05_optimization_stack }
+    - { n: 7, title: Small numbers, url: /14_quantization }
+- part: Many chips as one
+  line: 3
+  pages:
+    - { n: 8, title: Splitting the work, url: /07_parallelism }
+    - { n: 9, title: The wires between, url: /10_multi_gpu_interconnects }
+    - { n: 10, title: Grace and Vera, url: /09_nvidia_cpus }
+    - { n: 11, title: The rack is the computer, url: /11_data_center_architectures }
+- part: The business
+  line: 4
+  pages:
+    - { n: 12, title: NVIDIA’s own models, url: /06_nvidia_models }
+    - { n: 13, title: What it costs, url: /12_gpu_economics }
+    - { n: 14, title: The rivals, url: /13_asics_and_competitors }
+- part: Appendices
+  line: 5
+  pages:
+    - { n: A, title: From a diner to data centres, url: /appendix_a_company_history }
+    - { n: B, title: What comes next, url: /appendix_b_future_roadmap }
+- part: At the back
+  line: 0
+  pages:
+    - { title: The lab bench, url: /labs }
+    - { title: Glossary, url: /glossary }
+    - { title: Sources & Further Reading, url: /sources }
