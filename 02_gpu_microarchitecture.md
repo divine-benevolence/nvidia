@@ -426,6 +426,7 @@ __global__ void wmma_matmul(half* A, half* B, float* C, int M, int N, int K) {
 
 For maximum control, use PTX assembly:
 
+{% raw %}
 ```cpp
 __device__ void mma_fp16(uint32_t* d, uint32_t* a, uint32_t* b, uint32_t* c) {
     asm volatile(
@@ -441,6 +442,7 @@ __device__ void mma_fp16(uint32_t* d, uint32_t* a, uint32_t* b, uint32_t* c) {
     );
 }
 ```
+{% endraw %}
 
 ### Structured Sparsity (2:4 Sparsity)
 
